@@ -10,7 +10,9 @@ const TMP = path.join(OUT, 'reel-tmp');
 fs.mkdirSync(TMP, { recursive: true });
 const V = n => fs.readdirSync(UP).find(f => f.endsWith(`_${n}.mp4`)) && path.join(UP, fs.readdirSync(UP).find(f => f.endsWith(`_${n}.mp4`)));
 const PHONE = '0550046959';
-const navy = '#17305e', navy2 = '#0f2145', gold = '#c9a14a';
+const navy = '#192F4F', navy2 = '#101f36', gold = '#D2B070';
+const BRAND = process.argv[4] || path.join(__dirname, '..', 'assets', 'brand');
+const logo = f => 'data:image/png;base64,' + fs.readFileSync(path.join(BRAND, f)).toString('base64');
 
 // [source video number, start second, duration, wide(16:9)?, caption]
 const shots = [
@@ -32,7 +34,7 @@ const head = `<link href="https://fonts.googleapis.com/css2?family=Alexandria:wg
 .cap h1{display:inline-block;font:900 92px/1.15 Alexandria;background:${navy};padding:18px 36px;border-radius:22px;border-right:14px solid ${gold}}
 .cap p{display:inline-block;margin-top:18px;font:700 54px "IBM Plex Sans Arabic";background:${gold};color:${navy2};padding:10px 30px;border-radius:16px}
 </style>`;
-const mark = `<div class="mark"><i></i>شركة زاد النماء الطازج</div>`;
+const mark = `<div class="mark"><img src="${logo('logo-h-white.png')}" style="height:86px;display:block"></div>`;
 
 (async () => {
   const b = await chromium.launch();
@@ -45,14 +47,14 @@ const mark = `<div class="mark"><i></i>شركة زاد النماء الطازج
   }
   await p.setContent(`<!DOCTYPE html><html><head><meta charset="utf-8">${head}<style>body{background:radial-gradient(90% 60% at 50% 35%,#24467f,${navy2})}</style></head><body>
    <div style="position:absolute;inset:46px;border:4px solid ${gold};border-radius:40px"></div>
-   <div style="position:absolute;top:230px;left:0;right:0;text-align:center">
-     <div style="font:900 104px/1.15 Alexandria">مسلخ زاد النماء</div>
+   <div style="position:absolute;top:140px;left:0;right:0;text-align:center">
+     <img src="${logo('logo-v-white.png')}" style="height:330px"><div style="font:900 92px/1.15 Alexandria;margin-top:30px">مسلخ زاد النماء</div>
      <div style="font:800 64px Alexandria;color:${gold};margin-top:8px">بيشة</div>
    </div>
-   <div style="position:absolute;top:640px;left:110px;right:110px;display:grid;gap:30px;font:700 56px 'IBM Plex Sans Arabic'">
+   <div style="position:absolute;top:820px;left:110px;right:110px;display:grid;gap:26px;font:700 56px 'IBM Plex Sans Arabic'">
      <div>✓ ذبح للغير</div><div>✓ بيع دجاج مبرد مباشرة</div><div>✓ مقطعات وفيليه</div><div>✓ البيع نقداً</div>
    </div>
-   <div style="position:absolute;top:1200px;left:110px;right:110px;display:grid;grid-template-columns:1fr 1fr;gap:28px;text-align:center">
+   <div style="position:absolute;top:1250px;left:110px;right:110px;display:grid;grid-template-columns:1fr 1fr;gap:28px;text-align:center">
      <div style="background:#1f4a9a;border:4px solid ${gold};border-radius:28px;padding:30px 10px"><div style="font:700 34px Alexandria;color:${gold}">دجاج</div><div style="font:900 84px/1.1 Alexandria">فيروز</div></div>
      <div style="background:#f26a1b;border-radius:28px;padding:30px 10px"><div style="font:700 34px Alexandria">دجاج</div><div style="font:900 84px/1.1 Alexandria">فريش</div></div>
    </div>

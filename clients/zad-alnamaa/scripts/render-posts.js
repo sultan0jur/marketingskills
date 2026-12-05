@@ -5,12 +5,14 @@ const path = require('path');
 const fs = require('fs');
 
 const S = process.argv[2], OUT = process.argv[3];
+const BRAND = process.argv[4] || path.join(__dirname, '..', 'assets', 'brand');
+const logo = f => 'data:image/png;base64,' + fs.readFileSync(path.join(BRAND, f)).toString('base64');
 fs.mkdirSync(OUT, { recursive: true });
 const img = f => 'data:image/jpeg;base64,' + fs.readFileSync(path.join(S, f)).toString('base64');
 const PHONE = '0550046959';
 
 const C = {
-  navy: '#17305e', navy2: '#0f2145', gold: '#c9a14a', cream: '#f6f1e6',
+  navy: '#192F4F', navy2: '#101f36', gold: '#D2B070', cream: '#f7f3ea', teal: '#254B4E', rust: '#823D2C',
   fz: '#1f4a9a', fz2: '#132f6b', fzTeal: '#3fa79a',
   fr: '#f26a1b', fr2: '#d9530c', frG: '#2c7a33'
 };
@@ -37,7 +39,8 @@ h1,h2,.d{font-family:Alexandria,sans-serif}
 </style>`;
 
 const check = (c, bg) => `<svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="25" fill="${bg}"/><path d="M15 27l7 7 15-16" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-const company = (col = '#fff') => `<div class="co" style="color:${col}"><i></i><span>شركة زاد النماء الطازج</span></div>`;
+const company = (col = '#fff') => `<img src="${logo(col === '#fff' ? 'logo-h-white.png' : 'logo-h-navy.png')}" style="height:78px;display:block" alt="">`;
+const pattern = (op = .07) => `<div style="position:absolute;inset:0;background-image:url(${logo('mark-white.png')});background-size:120px;background-repeat:repeat;opacity:${op};pointer-events:none"></div>`;
 
 // Fairouz-style bag drawn in SVG (royal blue with gold frame), a stand-in until the real pack shot is supplied
 const fzBag = (fill = C.fz) => `<svg viewBox="0 0 300 440" width="300" height="440">
@@ -57,7 +60,7 @@ const posts = {
 <div class="photo" style="inset:0 0 520px 0;background-image:url(${img('v6_161.jpg')})"></div>
 <div style="position:absolute;inset:0 0 520px 0;background:linear-gradient(180deg,rgba(15,33,69,.55),rgba(15,33,69,0) 40%)"></div>
 <div style="position:absolute;top:44px;right:56px">${company()}</div>
-<div style="position:absolute;left:0;right:0;bottom:0;height:560px;background:${C.navy};padding:52px 56px 0">
+<div style="position:absolute;left:0;right:0;bottom:0;height:560px;background:${C.navy};padding:52px 56px 0">${pattern(.05)}
   <div class="chip" style="display:inline-block;background:${C.gold};color:${C.navy2};margin-bottom:18px">افتُتح حديثاً</div>
   <h1 style="font-size:66px;line-height:1.1;font-weight:900">مسلخ زاد النماء في بيشة</h1>
   <p style="font:600 30px 'IBM Plex Sans Arabic';opacity:.9;margin:12px 0 30px">جودة تُرى في الحبة قبل أن تُطبخ</p>
@@ -152,7 +155,7 @@ const posts = {
 '06-wholesale-partners': `
 <div class="photo" style="inset:0 0 640px 0;background-image:url(${img('v4_14.jpg')});background-position:center 55%"></div>
 <div style="position:absolute;top:44px;right:56px;background:rgba(15,33,69,.75);padding:12px 18px;border-radius:14px">${company()}</div>
-<div style="position:absolute;left:0;right:0;bottom:0;height:660px;background:${C.navy};padding:48px 56px 0">
+<div style="position:absolute;left:0;right:0;bottom:0;height:660px;background:${C.navy};padding:48px 56px 0">${pattern(.05)}
   <h1 style="font-size:64px;line-height:1.12;font-weight:900">ابدأ توزيعك مع زاد النماء</h1>
   <p style="font:600 29px 'IBM Plex Sans Arabic';margin:12px 0 28px;opacity:.9">للموزعين الجدد والشركات الصغيرة والمتوسطة والهايبرات والسوبرماركت</p>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
@@ -164,7 +167,7 @@ const posts = {
 <div class="foot" style="background:${C.navy2}"><span>تواصل مع فريق المبيعات</span><b>${PHONE}</b></div>`,
 
 '07-cuts-fillet': `
-<div style="position:absolute;inset:0;background:${C.fz2}"></div>
+<div style="position:absolute;inset:0;background:${C.navy}"></div>${pattern(.06)}
 <div style="position:absolute;top:50px;right:56px">${company()}</div>
 <div style="position:absolute;top:150px;right:56px;left:56px">
   <h1 style="font-size:84px;line-height:1.05;font-weight:900">مقطعات وفيليه</h1>
