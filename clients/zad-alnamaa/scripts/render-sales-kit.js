@@ -67,6 +67,7 @@ const pages = [
  <img src="${logo('logo-v-white.png')}" style="position:absolute;top:118mm;right:16mm;height:52mm">
  <div style="position:absolute;right:16mm;left:16mm;top:182mm;color:#fff">
   <div class="kick">حقيبة المبيعات 2026</div>
+  <div style="font-size:15pt;font-weight:700;color:${G};margin:2mm 0 3mm">من المزرعة إلى المائدة</div>
   <h1 style="font-size:40pt">دواجن سعودية<br>بجودة تُرى في الحبة</h1>
   <div class="rule"></div>
   <p style="font-size:13pt;color:#dfe4ee">الدجاج المبرد بعلامتي فيروز وفريش، والمقطعات والفيليه، وخدمة الذبح للغير، من مسلخ زاد النماء في بيشة.</p>
@@ -206,7 +207,8 @@ const pages = [
 `<section class="pg dark" style="background:${N}"><div class="pat"></div>
  <div style="position:absolute;top:60mm;left:0;right:0;text-align:center;color:#fff">
   <img src="${logo('logo-v-white.png')}" style="height:62mm">
-  <h2 style="margin-top:14mm;font-size:26pt">شريكك في الدواجن المبردة</h2>
+  <h2 style="margin-top:14mm;font-size:30pt;color:${G}">من المزرعة إلى المائدة</h2>
+  <p style="color:#fff;margin-top:3mm;font-size:15pt;font-weight:700">شريكك في الدواجن المبردة</p>
   <p style="color:#c9cfdb;margin-top:3mm;font-size:12pt">فيروز · فريش · مقطعات وفيليه · الذبح للغير</p>
   <div style="margin:16mm auto 0;display:inline-block;background:${G};color:${N2};border-radius:4mm;padding:5mm 12mm;font-size:24pt;font-weight:900" dir="ltr">${PHONE}</div>
   <p style="color:#dfe4ee;margin-top:8mm;font-size:12pt">هاتف وواتساب · المسلخ: محافظة بيشة</p>
