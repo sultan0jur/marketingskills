@@ -10,9 +10,9 @@ const PACK = { fz: uri(path.join(__dirname, '..', 'assets', 'packs', 'fairouz-pa
 const scenes = {
   'scene-fairouz-mandi': ['mandi', 'fz', 'left', 620, 'لمطاعم المندي', 'مندي يليق بضيوفك', 'دجاج فيروز · طعم مميز وحجم مميز'],
   'scene-fairouz-sufra': ['sufra', 'fz', 'center', 600, 'سفرة العائلة', 'حبة فيروز تجمع الأهل', 'طعم مميز وحجم مميز'],
-  'scene-fairouz-barr': ['barr', 'fz', 'left', 600, 'طلعة البر', 'الشواء أحلى بحبة فيروز', 'طعم مميز وحجم مميز'],
+  'scene-fairouz-barr': ['barr', 'fz', 'left', 600, 'رحلات العائلة', 'طلعة البر أحلى مع فيروز', 'طعم مميز وحجم مميز'],
   'scene-fresh-hyper': ['hyper', 'fr', 'center', 640, 'للهايبرات والسوبرماركت', 'فريش… طازج كل يوم', 'عبوة 800غ <bdi dir="ltr">±50</bdi> · اطلب عرض سعر الجملة'],
-  'scene-fresh-broast': ['broast', 'fr', 'right', 620, 'لمطاعم البروستد', 'قرمشة تبدأ من حبة طرية', 'دجاج فريش · طازج كل يوم'],
+  'scene-fresh-broast': ['broast', 'fr', 'right', 620, 'لمطاعم البروستد', 'قرمشة من حبة طرية', 'دجاج فريش · طازج كل يوم'],
   'scene-fresh-mall': ['mall', 'fr', 'left', 600, 'للمطاعم والمطابخ المركزية', 'فريش في كل طبق', 'توريد بالجملة · البيع نقداً'],
 };
 const WARM = new Set(['mandi', 'sufra', 'barr']);
