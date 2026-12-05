@@ -48,7 +48,7 @@ const mark = `<div class="mark"><img src="${logo('logo-h-white.png')}" style="he
   await p.setContent(`<!DOCTYPE html><html><head><meta charset="utf-8">${head}<style>body{background:radial-gradient(90% 60% at 50% 35%,#24467f,${navy2})}</style></head><body>
    <div style="position:absolute;inset:46px;border:4px solid ${gold};border-radius:40px"></div>
    <div style="position:absolute;top:140px;left:0;right:0;text-align:center">
-     <img src="${logo('logo-v-white.png')}" style="height:330px"><div style="font:900 92px/1.15 Alexandria;margin-top:30px">مسلخ زاد النماء · بيشة</div>
+     <img src="${logo('logo-v-white.png')}" style="height:330px"><div style="font:900 92px/1.15 Alexandria;margin-top:30px">مسلخ زاد النماء<br><span style="font-size:70px">بيشة</span></div>
      <div style="font:800 64px Alexandria;color:${gold};margin-top:8px">من المزرعة إلى المائدة</div>
    </div>
    <div style="position:absolute;top:820px;left:110px;right:110px;display:grid;gap:26px;font:700 56px 'IBM Plex Sans Arabic'">
