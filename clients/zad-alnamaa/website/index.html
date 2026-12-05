@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>زاد النماء</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a whole company website for a leading Saudi poultry producer, confident and clean
+   IDEA the company's own stationery and signage: navy and gold, the «زا» pattern behind every navy block
+   PICTURE the real Bisha processing line, full-bleed under the hero, then the plant in a photo grid
+   COLOUR navy #192F4F dominant, gold #D2B070 accent, white ground; Fairouz royal blue and Fresh orange only inside their brand cards
+   TYPE Alexandria throughout (the guide's Latin face; stands in for Noor in Arabic)
+   LAYOUT nav, hero over photo, brand pair, plant, farm-to-table journey, customers, toll slaughter, order form, footer */
+:root{color-scheme:light dark;
+--n:#192F4F;--n2:#101f36;--g:#D2B070;--g2:#b9964f;
+--bg:light-dark(#ffffff,#0d1a2e);--ink:light-dark(#192F4F,#e8edf5);--mute:light-dark(#56637a,#a9b4c6);
+--soft:light-dark(#f6f3ec,#13233c);--line:light-dark(#e2e5eb,#26385a);--card:light-dark(#ffffff,#132440);
+--fz:#1f4a9a;--fz2:#132f6b;--fr:#f26a1b;--frg:#2c7a33}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 Alexandria,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,58px);font-weight:900}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.pat{position:relative;isolation:isolate}
+.pat::before{content:"";position:absolute;inset:0;background:url(img/mark-white.png) 0 0/84px repeat;opacity:.05;z-index:-1;pointer-events:none}
+.kick{display:inline-block;font-size:14px;font-weight:700;color:var(--n2);background:var(--g);padding:3px 14px;border-radius:30px;margin-bottom:12px}
+.lead{font-size:18px;color:var(--mute);max-width:60ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:12px;font:700 16px Alexandria,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.btn.gold{background:var(--g);color:var(--n2)}
+.btn.gold:hover{background:#dcbd80}
+.btn.line{border-color:currentColor;background:transparent}
+:focus-visible{outline:3px solid var(--g);outline-offset:3px}
+nav{position:sticky;top:0;z-index:9;background:var(--n);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav img{height:48px;width:auto}
+nav ul{display:flex;gap:4px 22px;list-style:none;margin:0;padding:0;flex-wrap:wrap;margin-inline-start:auto}
+nav ul a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 0;display:inline-block}
+nav ul a:hover{color:var(--g)}
+.hero{position:relative;color:#fff;background:var(--n);overflow:hidden}
+.hero .ph{position:absolute;inset:0;background:url(img/v6_161.webp) center/cover}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(16,31,54,.96) 0%,rgba(16,31,54,.82) 45%,rgba(16,31,54,.35) 100%)}
+.hero .wrap{position:relative;padding:clamp(70px,10vw,140px) max(5vw,16px) clamp(60px,8vw,110px)}
+.hero .tag{color:var(--g);font-weight:800;font-size:clamp(20px,2.4vw,26px);margin-bottom:10px}
+.hero h1{max-width:13em}
+.hero .lead{color:#dfe5ef}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.facts{background:var(--n2);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.fact{padding:22px max(2vw,14px);border-inline-start:1px solid rgba(210,176,112,.25)}
+.fact:first-child{border:0}
+.fact b{display:block;color:var(--g);font-size:18px;font-weight:800}
+.fact span{font-size:14px;color:#c4ccda}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px 32px;flex-wrap:wrap;margin-bottom:34px}
+.head p{color:var(--mute);max-width:52ch}
+.brands{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.brand{border-radius:22px;padding:clamp(26px,3vw,40px);color:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:12px;min-height:420px}
+.brand.fz{background:radial-gradient(110% 80% at 80% 10%,#2d5fc0,var(--fz2))}
+.brand.fz::after{content:"";position:absolute;inset:12px;border:1.5px solid var(--g);border-radius:14px;pointer-events:none}
+.brand.fr{background:var(--fr)}
+.brand .nm{font-size:clamp(54px,6vw,76px);font-weight:900;line-height:1.05}
+.brand .pre{font-size:18px;font-weight:700}
+.brand ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}
+.brand li{display:flex;gap:10px;font-weight:600}
+.brand li::before{content:"✓";flex:none;font-weight:900}
+.brand.fz li::before,.brand.fz .pre,.brand.fz .sl{color:var(--g)}
+.brand .who{margin-top:auto;padding-top:14px;border-top:1px solid rgba(255,255,255,.25);font-size:15px}
+.brand.fr .badge{align-self:flex-start;background:var(--frg);border-radius:14px;padding:8px 22px;text-align:center;line-height:1.15}
+.brand.fr .photo{position:absolute;inset:0 auto 0 0;width:38%;background:url(img/v4_9.webp) center/cover}
+.brand.fr .txt{max-width:60%;display:flex;flex-direction:column;gap:12px;height:100%}
+.plant{background:var(--soft)}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:12px}
+.gal div{border-radius:16px;background-size:cover;background-position:center}
+.gal .a{grid-row:span 2;background-image:url(img/v6_152.webp)}
+.gal .b{background-image:url(img/v6_169.webp)}
+.gal .c{background-image:url(img/v6_177.webp)}
+.gal .d{grid-column:span 2;background-image:url(img/v6_1.webp)}
+.pts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.pt{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-weight:600;display:flex;gap:10px;align-items:flex-start}
+.pt::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23192F4F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/15px no-repeat}
+.journey{background:var(--n);color:#fff}
+.journey h2{color:#fff}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;position:relative;margin-top:10px;counter-reset:s}
+.steps::before{content:"";position:absolute;top:34px;right:10%;left:10%;height:2px;background:linear-gradient(90deg,var(--g),rgba(210,176,112,.3))}
+.step{text-align:center;padding:0 10px;position:relative}
+.step i{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 14px;border-radius:50%;background:var(--n2);border:2px solid var(--g);color:var(--g);font:900 24px Alexandria;font-style:normal}
+.step b{display:block;font-size:18px;color:var(--g)}
+.step span{font-size:14px;color:#c9d1de}
+.segs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.seg{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--card);display:flex;flex-direction:column;gap:8px}
+.seg em{font-style:normal;font-size:13px;font-weight:700;color:var(--g2)}
+.seg p{color:var(--mute);font-size:15px}
+.seg .rec{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);font-size:14px;font-weight:600}
+.toll{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.toll .ph{border-radius:20px;min-height:380px;background:url(img/v6_145.webp) center 75%/cover}
+.tsteps{display:grid;gap:14px;margin-top:22px}
+.tsteps div{display:flex;gap:14px;align-items:flex-start}
+.tsteps b{flex:none;width:40px;height:40px;border-radius:50%;background:var(--n);color:var(--g);display:grid;place-items:center;font-weight:900}
+.tsteps p{color:var(--mute);font-size:15px}
+.order{background:var(--soft)}
+.og{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;align-items:start}
+.terms{background:var(--n);color:#fff;border-radius:20px;padding:28px}
+.terms li{margin-bottom:8px}
+form{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,30px)}
+.r2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Alexandria,sans-serif;padding:11px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+#out{background:var(--soft);border-radius:12px;padding:14px;white-space:pre-wrap;font-size:15px}
+.ob{display:flex;gap:10px;flex-wrap:wrap}
+.ob .btn{flex:1 1 200px}
+.note{font-size:13px;color:var(--mute)}
+footer{background:var(--n2);color:#c9d1de}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:30px}
+footer img{height:64px;width:auto}
+footer h3{color:var(--g);font-size:16px;margin-bottom:10px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--g)}
+footer bdi{white-space:nowrap}
+.copy{border-top:1px solid rgba(255,255,255,.1);padding:16px max(5vw,16px);text-align:center;font-size:13px;color:#8d99ad}
+@media(max-width:960px){.pts{grid-template-columns:repeat(2,minmax(0,1fr))}.segs{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr);gap:18px}.steps::before{display:none}.step{display:grid;grid-template-columns:68px minmax(0,1fr);gap:16px;text-align:start;align-items:center}.step i{margin:0}}
+@media(max-width:800px){.brands,.toll,.og{grid-template-columns:minmax(0,1fr)}.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(3){border:0}footer .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav ul{margin-inline-start:0;width:100%;overflow-x:auto;flex-wrap:nowrap}nav ul a{white-space:nowrap}.gal{grid-template-columns:1fr 1fr;grid-template-rows:180px 130px 130px}.gal .a{grid-column:span 2;grid-row:auto}.gal .d{grid-column:span 2}.pts,.segs,.r2{grid-template-columns:minmax(0,1fr)}.brand.fr .photo{display:none}.brand.fr .txt{max-width:none}.toll .ph{min-height:240px}}
+</style>
+</head>
+<body>
+<nav aria-label="القائمة الرئيسية"><div class="wrap">
+  <a href="#top" aria-label="شركة زاد النماء الطازج، الصفحة الرئيسية"><img src="img/logo-h-white.png" alt="شركة زاد النماء الطازج" width="131" height="48"></a>
+  <ul>
+    <li><a href="#brands">علاماتنا</a></li>
+    <li><a href="#plant">مسلخ بيشة</a></li>
+    <li><a href="#journey">من المزرعة إلى المائدة</a></li>
+    <li><a href="#customers">لمن نوفر</a></li>
+    <li><a href="#toll">الذبح للغير</a></li>
+    <li><a href="#order">اطلب الآن</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="ph" role="img" aria-label="خط الذبح والتجهيز في مسلخ زاد النماء ببيشة"></div>
+  <div class="wrap">
+    <div class="tag">من المزرعة إلى المائدة</div>
+    <h1>دواجن سعودية بجودة تُرى في الحبة</h1>
+    <p class="lead">شركة زاد النماء الطازج تنتج لحوم الدواجن المبردة والمجمدة من مسلخها الحديث في بيشة، بعلامتي فيروز وفريش، مع المقطعات والفيليه وخدمة الذبح للغير.</p>
+    <div class="acts">
+      <a class="btn gold" href="#order">اطلب عرض سعر</a>
+      <a class="btn line" href="#plant">تعرّف على المسلخ</a>
+    </div>
+  </div>
+</header>
+
+<section class="facts" aria-label="لمحة"><div class="wrap">
+  <div class="fact"><b>مسلخ حديث</b><span>افتُتح في محافظة بيشة</span></div>
+  <div class="fact"><b>علامتان مسجلتان</b><span>فيروز وفريش</span></div>
+  <div class="fact"><b>جملة ونقداً</b><span>للشركات والموزعين</span></div>
+  <div class="fact"><b>انتشار واسع</b><span>عبر وكلاء في مناطق المملكة</span></div>
+</div></section>
+
+<section class="band" id="brands"><div class="wrap">
+  <div class="head"><div><span class="kick">علاماتنا</span><h2>علامتان لكل احتياج</h2></div><p>فيروز للفئة المميزة التي تبني سمعتها على الجودة، وفريش للانتشار اليومي الواسع.</p></div>
+  <div class="brands">
+    <article class="brand fz">
+      <div class="pre">دجاج</div>
+      <div class="nm">فيروز</div>
+      <div class="sl" style="font-size:20px;font-weight:700">طعم مميز وحجم مميز</div>
+      <ul>
+        <li>العلامة الأعلى سمعة وقيمة في الشركة</li>
+        <li>حبة بيضاء ناصعة بلا كدمات ولا بقع</li>
+        <li>وزن متناسق 900غ ±50</li>
+        <li>منتج سعودي، إنتاج زاد النماء الطازج</li>
+      </ul>
+      <p class="who">للمطاعم التي تبني سمعتها على الحبة، وأقسام المنتجات المميزة في الهايبرات، وسفرة المناسبات. <b style="color:var(--g)">اطلبه بالاسم.</b></p>
+    </article>
+    <article class="brand fr">
+      <div class="photo" role="img" aria-label="صناديق عبوات فريش بعد التعبئة"></div>
+      <div class="txt">
+        <div class="badge"><div style="font-size:14px">دجاج</div><div style="font-size:34px;font-weight:900">فريش</div><div style="font-size:14px;font-weight:800;letter-spacing:2px">FRESH</div></div>
+        <div class="nm" style="font-size:clamp(36px,4vw,48px)">طازج كل يوم</div>
+        <ul>
+          <li>مبرد دائماً لحفظ الجودة والنكهة</li>
+          <li>عبوة 800غ ±50</li>
+          <li>صناعة سعودية</li>
+          <li>منتشر عبر وكلائنا في مناطق المملكة</li>
+        </ul>
+        <p class="who">للموزعين والسوبرماركت والبقالات ومحلات البروستد. <b>كن موزعاً لفريش في منطقتك.</b></p>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band plant" id="plant"><div class="wrap">
+  <div class="head"><div><span class="kick">مسلخ بيشة</span><h2>مسلخ حديث افتُتح ليخدم المنطقة</h2></div><p>لقطات حقيقية من خطوط الذبح والتجهيز في مسلخ زاد النماء بمحافظة بيشة.</p></div>
+  <div class="gal" role="img" aria-label="صور من داخل مسلخ زاد النماء: خطوط الذبح، صالة التجهيز، طاولات التغليف، ولافتة المسلخ">
+    <div class="a"></div><div class="b"></div><div class="c"></div><div class="d"></div>
+  </div>
+  <div class="pts">
+    <div class="pt">بياض ناصع للحبة</div><div class="pt">سلامة من الكدمات</div>
+    <div class="pt">خالية من البقع</div><div class="pt">طراوة عالية</div>
+    <div class="pt">أعلى درجات التنظيف والتعقيم</div><div class="pt">ذبح يومي بإشراف مختص</div>
+    <div class="pt">تجهيز وتغليف صحي</div><div class="pt">تبريد مثالي واستلام فوري للطلبات</div>
+  </div>
+</div></section>
+
+<section class="band journey pat" id="journey"><div class="wrap">
+  <div class="head"><div><span class="kick">رحلة الحبة</span><h2>من المزرعة إلى المائدة</h2></div><p style="color:#c9d1de">نمسك السلسلة من أولها إلى آخرها، فنعرف من أين جاءت كل حبة وكيف وصلت إليك.</p></div>
+  <div class="steps">
+    <div class="step"><i>1</i><div><b>المزرعة</b><span>دواجن من مزارعنا</span></div></div>
+    <div class="step"><i>2</i><div><b>مسلخ بيشة</b><span>ذبح يومي بإشراف مختص</span></div></div>
+    <div class="step"><i>3</i><div><b>التبريد والتغليف</b><span>تجهيز وتغليف صحي وتبريد مثالي</span></div></div>
+    <div class="step"><i>4</i><div><b>التوزيع</b><span>إلى الوكلاء والعملاء في مناطق المملكة</span></div></div>
+    <div class="step"><i>5</i><div><b>المائدة</b><span>في مطعمك أو على سفرة بيتك</span></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="customers"><div class="wrap">
+  <div class="head"><div><span class="kick">لمن نوفر</span><h2>لكل مطبخ حبته المناسبة</h2></div><p>دجاج مبرد بحبة كاملة، ومقطعات حسب الطلب، وفيليه صدور، بالجملة والبيع نقداً.</p></div>
+  <div class="segs" id="segs"></div>
+</div></section>
+
+<section class="band plant" id="toll"><div class="wrap toll">
+  <div>
+    <span class="kick">الذبح للغير</span>
+    <h2>اذبح دواجنك عندنا بمعايير زاد النماء</h2>
+    <p class="lead">مسلخ بيشة جاهز لاستقبال طلبات الذبح لمربي الدواجن والشركات، بالخطوط نفسها والنظافة نفسها التي ننتج بها علامتينا.</p>
+    <div class="tsteps">
+      <div><b>1</b><div><h3>احجز موعدك</h3><p>اتصل أو راسلنا على واتساب وحدد الكمية واليوم.</p></div></div>
+      <div><b>2</b><div><h3>سلّم دواجنك</h3><p>تستلمها خطوط المسلخ في الموعد المتفق عليه.</p></div></div>
+      <div><b>3</b><div><h3>ذبح وتجهيز</h3><p>ذبح يومي بإشراف مختص، وتنظيف وتعقيم بأعلى الدرجات.</p></div></div>
+      <div><b>4</b><div><h3>استلم إنتاجك</h3><p>مبرداً ومغلفاً تغليفاً صحياً.</p></div></div>
+    </div>
+  </div>
+  <div class="ph" role="img" aria-label="خط الذبح في مسلخ زاد النماء"></div>
+</div></section>
+
+<section class="band order" id="order"><div class="wrap og">
+  <div>
+    <span class="kick">اطلب الآن</span>
+    <h2>ابدأ تعاملك معنا</h2>
+    <p class="lead">اكتب طلبك وسنجهّز لك رسالة واتساب جاهزة لفريق المبيعات، أو اتصل بنا مباشرة.</p>
+    <div class="terms pat" style="margin-top:24px">
+      <h3 style="color:var(--g)">شروط البيع</h3>
+      <ul style="margin:12px 0 0;padding-inline-start:20px">
+        <li>البيع بالجملة في المرحلة الحالية، والتجزئة قريباً</li>
+        <li>البيع نقداً</li>
+        <li>الأسعار تُحدَّث أسبوعياً، اطلب القائمة على واتساب</li>
+      </ul>
+      <p style="margin-top:16px;font-size:22px;font-weight:900;color:var(--g)"><bdi dir="ltr">0550046959</bdi></p>
+      <p style="font-size:14px;color:#c9d1de">هاتف وواتساب</p>
+    </div>
+  </div>
+  <form id="f" novalidate>
+    <div class="r2">
+      <label for="fname">الاسم أو اسم المنشأة<input id="fname" autocomplete="organization"></label>
+      <label for="fphone">رقم الجوال<input id="fphone" type="tel" inputmode="tel" dir="ltr" placeholder="05xxxxxxxx"></label>
+    </div>
+    <div class="r2">
+      <label for="ftype">نوع العميل<select id="ftype"><option>مطعم مندي</option><option>محل بروستد</option><option>محل شواية</option><option>شاورما أو زنجر</option><option>هايبر أو سوبرماركت</option><option>موزع أو شركة</option><option>مربي دواجن (ذبح للغير)</option></select></label>
+      <label for="fcity">المدينة<input id="fcity"></label>
+    </div>
+    <label for="fbrand">العلامة<select id="fbrand"><option>فيروز</option><option>فريش</option><option>الاثنتان</option><option>مقطعات وفيليه</option><option>خدمة الذبح للغير</option></select></label>
+    <label for="fitems">الطلب والكمية التقريبية<textarea id="fitems" placeholder="مثال: 50 كرتون فيروز أسبوعياً، و20 كجم فيليه"></textarea></label>
+    <button class="btn gold" type="submit">جهّز رسالة الطلب</button>
+    <p id="err" class="note" role="alert" hidden>فضلاً اكتب الاسم ورقم الجوال.</p>
+    <div id="res" hidden>
+      <div id="out" aria-live="polite"></div>
+      <div class="ob" style="margin-top:12px">
+        <a class="btn gold" id="wa" href="https://wa.me/966550046959" target="_blank" rel="noopener">أرسلها على واتساب</a>
+        <button class="btn line" type="button" id="copy">انسخ الرسالة</button>
+      </div>
+    </div>
+  </form>
+</div></section>
+
+<footer class="band pat" style="padding-block:48px"><div class="wrap">
+  <div>
+    <img src="img/logo-h-white.png" alt="شركة زاد النماء الطازج" width="174" height="64">
+    <p style="margin-top:14px;color:var(--g);font-weight:700">من المزرعة إلى المائدة</p>
+    <p style="font-size:14px;margin-top:6px">إنتاج لحوم الدواجن المبردة والمجمدة.</p>
+  </div>
+  <div>
+    <h3>تواصل</h3>
+    <p>هاتف وواتساب: <bdi dir="ltr">0550046959</bdi></p>
+    <p>المسلخ: محافظة بيشة</p>
+    <p><a href="https://www.facebook.com/people/%D8%B2%D8%A7%D8%AF-%D8%A7%D9%84%D9%86%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D8%B7%D8%A7%D8%B2%D8%AD-zad-elnma/61596062777933/" target="_blank" rel="noopener">صفحتنا على فيسبوك</a></p>
+  </div>
+  <div>
+    <h3>منتجاتنا</h3>
+    <p>دجاج فيروز · دجاج فريش</p>
+    <p>مقطعات وفيليه</p>
+    <p>دواجن مجمدة · شاورما · مصنعات</p>
+    <p>خدمة الذبح للغير</p>
+  </div>
+</div></footer>
+<div class="copy" style="background:var(--n2)">© شركة زاد النماء الطازج · منتج سعودي</div>
+
+<script>
+{
+const S=[
+ ["مطاعم المندي","حبة طرية متناسقة الحجم تتحمل الطبخ الطويل وتبقى عصيرية.","حبة كاملة فيروز"],
+ ["محلات البروستد","قطع متقاربة الحجم تنضج معاً بلون ذهبي موحد.","مقطعات حسب المقاس"],
+ ["محلات الشواية","حبة بيضاء نظيفة بلا بقع، تبدو جميلة على السيخ أمام الزبون.","حبة كاملة فيروز"],
+ ["الشاورما والزنجر","فيليه صدور نظيف بلا عظم وبلا جلد، جاهز للتتبيل.","فيليه صدور"],
+ ["الهايبرات والسوبرماركت","علامتان يطلبهما المتسوق، وتوريد منتظم.","فيروز وفريش"],
+ ["الموزعون والشركات الناشئة","مورّد تبدأ معه توزيعك بكمية تناسبك.","فريش أولاً"]];
+document.getElementById('segs').innerHTML=S.map(s=>`<article class="seg"><h3>${s[0]}</h3><p>${s[1]}</p><div class="rec"><em>نقترح لك: </em>${s[2]}</div></article>`).join('');
+const $=id=>document.getElementById(id);
+$('f').addEventListener('submit',e=>{e.preventDefault();
+ const v=id=>$(id).value.trim();
+ if(!v('fname')||!v('fphone')){$('err').hidden=false;$('res').hidden=true;return}
+ $('err').hidden=true;
+ const msg=`طلب جديد – زاد النماء\nالاسم: ${v('fname')}\nالجوال: ${v('fphone')}\nنوع العميل: ${v('ftype')}\nالمدينة: ${v('fcity')||'-'}\nالعلامة: ${v('fbrand')}\nالطلب:\n${v('fitems')||'-'}`;
+ $('out').textContent=msg;$('wa').href='https://wa.me/966550046959?text='+encodeURIComponent(msg);$('res').hidden=false;$('copy').textContent='انسخ الرسالة'});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('out').textContent);$('copy').textContent='نُسخت الرسالة'}catch(_){$('copy').textContent='تعذّر النسخ، حدّد النص وانسخه'}});
+}
+</script>
+</body>
+</html>
